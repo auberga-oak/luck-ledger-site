@@ -141,10 +141,11 @@ if errors:
 out = []
 if latest:
     L = latest
+    cw = " w2" if len(str(L["move"])) > 1 else ""  # two-digit habit numbers keep 2ch so the count-up does not jump
     out.append(
         f'<section class="latest reveal" id="issue-{L["number"]}"><p class="kicker">Latest {DOT} Issue #{L["number"]} {DOT} {nice(L["date"])}</p>\n'
         f'<h2>{e(L["title"])}</h2><p>{e(L["teaser"])}</p>\n'
-        f'<p class="move"><a href="moves/{L["move"]}.html" aria-label="Luck habit #{L["move"]}">Luck habit #<span class="count" data-to="{L["move"]}">{L["move"]}</span></a> of 33: {e(L["move_line"])}</p>'
+        f'<p class="move"><a href="moves/{L["move"]}.html" aria-label="Luck habit #{L["move"]}">Luck habit #<span class="count{cw}" data-to="{L["move"]}">{L["move"]}</span></a> of 33: {e(L["move_line"])}</p>'
     )
     if L.get("youtube"):
         y = e(L["youtube"])
