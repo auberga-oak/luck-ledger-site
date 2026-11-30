@@ -1,4 +1,4 @@
-(()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(()=>{document.querySelectorAll('.nextup[data-until]').forEach(n=>{if(Date.now()>=Date.parse(n.dataset.until))n.hidden=true});const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const els=document.querySelectorAll('.reveal');
 if(calm||!('IntersectionObserver'in window)){els.forEach(e=>e.classList.add('in'));return;}
 document.documentElement.classList.add('motion');

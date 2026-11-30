@@ -169,7 +169,9 @@ if latest:
     nxt = nsend.strftime("%A %-d %b at %H:%M") + " Stockholm time"
     out.append(
         f'<p class="note">Source: <a href="{e(L["source_url"])}">{e(L["source_name"])}</a></p>\n'
-        f'<p class="note nextup">Next story: {nxt}. <a href="#signup">Get it by email</a>, free.</p></section>'
+        # data-until lets motion.js hide this line once that Sunday has passed and no newer issue is built.
+        f'<p class="note nextup" data-until="{nsend.astimezone(datetime.timezone.utc):%Y-%m-%dT%H:%M:%SZ}">'
+        f'Next story: {nxt}. <a href="#signup">Get it by email</a>, free.</p></section>'
     )
 elif not issues:
     out.append(
