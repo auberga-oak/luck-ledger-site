@@ -49,3 +49,4 @@ a{color:#2f7a4f}:focus-visible{outline:3px solid #2f7a4f;outline-offset:3px}
 button:disabled{opacity:.75;cursor:progress}
 h1,h2,.lead{text-wrap:balance}
 @media print{.motion .reveal{opacity:1;transform:none;transition:none}.pulse{animation:none}}
+.earlier li>b{display:block}
