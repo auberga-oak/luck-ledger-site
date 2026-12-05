@@ -51,3 +51,4 @@ h1,h2,.lead{text-wrap:balance}
 @media print{.motion .reveal{opacity:1;transform:none;transition:none}.pulse{animation:none}}
 .earlier li>b{display:block}
 h2{line-height:1.25}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
