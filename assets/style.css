@@ -53,3 +53,4 @@ h1,h2,.lead{text-wrap:balance}
 h2{line-height:1.25}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+#main:focus{outline:none}
