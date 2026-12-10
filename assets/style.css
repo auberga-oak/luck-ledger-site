@@ -57,3 +57,4 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 [id^=issue-]{scroll-margin-top:24px}.earlier li:target{background:#d6ecdd;margin:0 -12px;padding:10px 12px 10px 9px;border-left:3px solid #2f7a4f;border-radius:6px}
 @media(hover:hover){.tile:hover{border-color:#2f7a4f;color:#2a241d}.tile.has:hover{background:#c2e2cc}.tile.on:hover{background:#26663f;border-color:#26663f;color:#fff}}
 .tile:focus-visible{border-color:#2f7a4f;color:#2a241d}.tile.has:focus-visible{background:#c2e2cc}.tile.on:focus-visible{background:#26663f;border-color:#26663f;color:#fff}
+::selection{background:#d6ecdd;color:#2b2622}
