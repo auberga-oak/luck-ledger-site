@@ -61,3 +61,4 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .tile:focus-visible{outline-offset:1px}
 input{font-family:system-ui,sans-serif}input::placeholder{color:#6f6559;opacity:1}
 @media(hover:hover){button:disabled:hover{background:#2f7a4f}}
+button:active:not(:disabled),.btn:active{background:#1f5735}
