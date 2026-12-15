@@ -64,3 +64,4 @@ input{font-family:system-ui,sans-serif}input::placeholder{color:#6f6559;opacity:
 button:active:not(:disabled),.btn:active{background:#1f5735}
 .is-pressed:not(:disabled){background:#1f5735}
 p,li{text-wrap:pretty}
+@media(max-width:359px){.signup input{padding-left:4px;padding-right:4px}}
