@@ -65,3 +65,4 @@ button:active:not(:disabled),.btn:active{background:#1f5735}
 .is-pressed:not(:disabled){background:#1f5735}
 p,li{text-wrap:pretty}
 @media(max-width:359px){.signup input{padding-left:4px;padding-right:4px}}
+footer a{display:inline-block;padding:4px 2px}
