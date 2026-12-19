@@ -68,3 +68,4 @@ p,li{text-wrap:pretty}
 footer a{display:inline-block;padding:4px 2px}
 .note a,.mv,.move a{padding:2px 0;line-height:25px}
 .gdpr a{padding:2px 0 6px;line-height:25px}
+.earlier li:target a{color:#1f5735}
