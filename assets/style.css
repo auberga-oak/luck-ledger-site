@@ -70,3 +70,4 @@ footer a{display:inline-block;padding:4px 2px}
 .earlier li:target a{color:#1f5735}
 @media(hover:hover){a:not(.btn,.tile,.logo,.quiet):hover{color:#1f5735}.quiet:hover{color:#2b2622}.earlier li:target a:hover{color:#15452a}}
 @media(hover:hover){.yt:hover .play,.vthumb:hover .play{background:#26663f}}.yt:focus-visible .play,.vthumb:focus-visible .play{background:#26663f}.yt:active .play,.vthumb:active .play{background:#1f5735}
+.tile:active{background:#ede4d3;border-color:#2f7a4f;color:#2a241d}.tile.has:active{background:#aed7bb;border-color:#15452a}.tile.on:active{background:#1f5735;border-color:#1f5735;color:#fff}
