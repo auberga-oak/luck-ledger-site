@@ -50,7 +50,7 @@ h1,h2,.lead{text-wrap:balance}
 @media print{.motion .reveal{opacity:1;transform:none;transition:none}.pulse{animation:none}}
 .earlier li>b{display:block}
 h2{line-height:1.25}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 #main:focus{outline:none}
 [id^=issue-]{scroll-margin-top:24px}.earlier li:target{background:#d6ecdd;margin:0 -12px;padding:10px 12px 10px 9px;border-left:3px solid #2f7a4f;border-radius:6px}
