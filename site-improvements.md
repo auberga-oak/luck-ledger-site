@@ -92,3 +92,4 @@
 | 2026-12-30 | The signup email field on the homepage now has `enterkeyhint="send"`, which asks phone keyboards to show a send key. The live homepage looks unchanged at 1280 and 390 px. The tester passed this on a throwaway copy (as `592c720`) before it went to main. Commit `dbd1010`, identical change. | none |
 | 2026-12-31 | The site now keeps its own light colours when a phone browser forces dark mode. In normal mode the homepage looks unchanged at 1280 and 390 px. Stylesheet now `?v=20261231` on all 36 pages that use it. The tester passed this on a throwaway copy (as `9f72a4b`) before it went to main. Commit `963f56d`, identical change. | none |
 | 2027-01-01 | Every page now tints the phone browser bar in the site's cream colour, and the privacy page now shows the site icon in its tab. Commit `7f1c578`. | none |
+| 2027-01-01 | The footer copyright year now reads 2027. Commit `8c0468f`. | none |
